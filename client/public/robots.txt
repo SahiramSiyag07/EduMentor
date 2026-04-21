@@ -1,0 +1,17 @@
+# https://www.robotstext.org/robotstxt.html
+# User-agent: *
+# Disallow: /dashboard/
+# Disallow: /api/
+# Disallow: /*?
+# Crawl-delay: 1
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+Disallow: /dashboard
+Disallow: /api
+Disallow: /*?
+
+Sitemap: https://edumentor.com/sitemap.xml

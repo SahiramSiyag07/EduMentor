@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/logo.jpg" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo.jpg" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <link rel="mask-icon" href="%PUBLIC_URL%/logo.jpg" color="#4F46E5" />
+    <link rel="shortcut icon" href="%PUBLIC_URL%/logo.jpg" />
+    
+    <!-- PWA -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0A0F1E" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="EduMentor" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="EduMentor" />
+    <meta name="msapplication-TileColor" content="#0A0F1E" />
+    <meta name="msapplication-config" content="none" />
+    <meta name="full-screen" content="yes" />
+    <meta name="x5-fullscreen" content="true" />
+    <meta name="360-fullscreen" content="true" />
+    
+    <!-- SEO - Meta Tags -->
+    <title>Edukter - Student Mentorship Platform | Learn from Expert Teachers</title>
+    <meta name="description" content="Connect with expert teachers for personalized learning experiences. Video calls, real-time chat, flexible scheduling. Join 10,000+ students learning on EduMentor." />
+    <meta name="keywords" content="online tutoring, mentorship, learning platform, video calling, education, teachers, students" />
+    <meta name="author" content="EduMentor" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="English" />
+    <meta name="revisit-after" content="1 day" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://edumentor.com/" />
+    <meta property="og:title" content="EduMentor - Student Mentorship Platform" />
+    <meta property="og:description" content="Connect with expert teachers for personalized learning experiences. Video calls, real-time chat, flexible scheduling." />
+    <meta property="og:image" content="https://edumentor.com/logo512.png" />
+    <meta property="og:site_name" content="EduMentor" />
+    <meta property="og:locale" content="en_US" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://edumentor.com/" />
+    <meta name="twitter:title" content="EduMentor - Student Mentorship Platform" />
+    <meta name="twitter:description" content="Connect with expert teachers for personalized learning experiences." />
+    <meta name="twitter:image" content="https://edumentor.com/logo512.png" />
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalWebApplication",
+      "name": "EduMentor",
+      "description": "Student Mentorship Platform connecting students with expert teachers",
+      "url": "https://edumentor.com",
+      "logo": "https://edumentor.com/logo512.png",
+      "applicationCategory": "EducationApplication",
+      "operatingSystem": "Web Browser",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "10000"
+      },
+      "creator": {
+        "@type": "Organization",
+        "name": "EduMentor",
+        "url": "https://edumentor.com"
+      }
+    }
+    </script>
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- Preload critical assets -->
+    <link rel="preload" href="/logo.jpg" as="image" />
+  </head>
+  
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    
+    <!-- Register Service Worker -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((registration) => {
+              console.log('SW registered:', registration.scope);
+            })
+            .catch((error) => {
+              console.log('SW registration failed:', error);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>

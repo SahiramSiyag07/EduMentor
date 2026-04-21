@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-surface: #1c1917;
+  --color-surface-subtle: #262220;
+  --color-border: #3d3835;
+  --color-text: #f5f2ef;
+  --color-text-muted: #a09a95;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 500;
+  line-height: 1.6;
+  color: #f5f2ef;
+  background-color: #1c1917;
+  text-rendering: optimizeLegibility;
+}
+
+/* Force dark theme for all form elements */
+input, textarea, select {
+  background-color: #262220 !important;
+  color: #f5f2ef !important;
+  border-color: #3d3835 !important;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #9a7f63 !important;
+  box-shadow: 0 0 0 2px rgba(154, 127, 99, 0.2) !important;
+}
+
+/* Specific overrides for common Tailwind classes */
+.bg-white { background-color: #262220 !important; }
+.bg-gray-50 { background-color: #1c1917 !important; }
+.bg-gray-100 { background-color: #262220 !important; }
+.bg-gray-200 { background-color: #3d3835 !important; }
+.text-gray-900 { color: #f5f2ef !important; }
+.text-gray-800 { color: #eee9e4 !important; }
+.text-gray-700 { color: #ddd4cb !important; }
+.text-gray-600 { color: #a09a95 !important; }
+.border-gray-200 { border-color: #3d3835 !important; }
+.border-gray-300 { border-color: #4e3f38 !important; }
+
+/* Ensure placeholders are visible */
+::placeholder {
+  color: #a09a95 !important;
+  opacity: 0.8 !important;
+}
+
+/* Typography - Human crafted feel */
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #f5f2ef;
+}
+
+h1 { font-size: 2.75rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+
+body {
+  font-weight: 500;
+  color: #f5f2ef;
+}
+
+.font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-accent {
+  font-family: 'DM Sans', system-ui, sans-serif;
+}
+
+/* Elegant cards - less glass, more substance */
+.card {
+  @apply bg-white dark:bg-dark-card rounded-card shadow-card border border-surface-border dark:border-dark-border;
+}
+
+.card-hover {
+  @apply transition-all duration-300 ease-out;
+}
+
+.card-hover:hover {
+  @apply shadow-elevated -translate-y-0.5;
+}
+
+/* Refined buttons - less gradient, more solid */
+.btn {
+  @apply inline-flex items-center justify-center px-5 py-2.5 rounded-button font-medium transition-all duration-200;
+}
+
+.btn-primary {
+  @apply bg-primary-700 text-white hover:bg-primary-800 active:bg-primary-900;
+}
+
+.btn-secondary {
+  @apply bg-surface-subtle dark:bg-dark-surface border border-surface-border dark:border-dark-border text-surface-text dark:text-dark-text hover:bg-surface-muted dark:hover:bg-dark-border;
+}
+
+.btn-ghost {
+  @apply text-surface-textMuted dark:text-dark-textMuted hover:bg-surface-subtle dark:hover:bg-dark-border;
+}
+
+/* Elegant inputs */
+.input {
+  @apply w-full px-4 py-3 rounded-input border border-surface-border dark:border-dark-border bg-white dark:bg-dark-surface text-surface-text dark:text-dark-text placeholder-surface-textMuted dark:placeholder-dark-textMuted transition-all duration-200;
+}
+
+.input:focus {
+  @apply outline-none border-primary-400 ring-2 ring-primary-100 dark:ring-primary-900;
+}
+
+/* Elegant badges */
+.badge {
+  @apply inline-flex items-center px-2.5 py-1 rounded-full text-small font-medium;
+}
+
+.badge-primary {
+  @apply bg-primary-100 text-primary-800 dark:bg-primary-900/30 dark:text-primary-200;
+}
+
+.badge-success {
+  @apply bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-200;
+}
+
+.badge-warning {
+  @apply bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-200;
+}
+
+.badge-danger {
+  @apply bg-red-100 text-red-800 dark:bg-red-900/30 dark:text-red-200;
+}
+
+/* Human-crafted avatars */
+.avatar {
+  @apply rounded-full object-cover bg-surface-muted;
+}
+
+.avatar-ring {
+  @apply ring-2 ring-white dark:ring-dark-surface;
+}
+
+/* Status indicators */
+.status-dot {
+  @apply w-2 h-2 rounded-full;
+}
+
+.status-online {
+  @apply bg-green-500;
+}
+
+.status-offline {
+  @apply bg-gray-400;
+}
+
+.status-busy {
+  @apply bg-red-500;
+}
+
+/* Elegant dividers */
+.divider {
+  @apply border-t border-surface-border dark:border-dark-border;
+}
+
+/* Refined shadows */
+.shadow-soft {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.shadow-card {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+}
+
+/* Chat bubbles - refined */
+.chat-bubble {
+  @apply max-w-[80%] px-4 py-2.5 rounded-2xl;
+}
+
+.chat-bubble-sent {
+  @apply bg-primary-600 text-white rounded-br-md;
+}
+
+.chat-bubble-received {
+  @apply bg-surface-muted dark:bg-dark-border text-surface-text dark:text-dark-text rounded-bl-md;
+}
+
+/* Meeting controls - refined */
+.meeting-controls {
+  @apply flex items-center gap-3 bg-dark-surface/95 backdrop-blur-sm px-6 py-3 rounded-full;
+}
+
+.meeting-btn {
+  @apply w-12 h-12 rounded-full flex items-center justify-center transition-all duration-200;
+}
+
+.meeting-btn-default {
+  @apply bg-dark-border text-dark-text hover:bg-dark-border/80;
+}
+
+.meeting-btn-danger {
+  @apply bg-red-600 text-white hover:bg-red-700;
+}
+
+.meeting-btn-active {
+  @apply bg-primary-600 text-white;
+}
+
+/* Status badges for bookings */
+.booking-status {
+  @apply px-3 py-1.5 rounded-full text-small font-medium;
+}
+
+/* Elegant tables */
+.table-container {
+  @apply overflow-x-auto rounded-card border border-surface-border dark:border-dark-border;
+}
+
+.table {
+  @apply w-full text-left;
+}
+
+.table th {
+  @apply px-4 py-3 text-small font-semibold text-surface-textMuted dark:text-dark-textMuted uppercase tracking-wider bg-surface-subtle dark:bg-dark-surface border-b border-surface-border dark:border-dark-border;
+}
+
+.table td {
+  @apply px-4 py-3 text-body border-b border-surface-border dark:border-dark-border;
+}
+
+.table tr:hover td {
+  @apply bg-surface-subtle dark:bg-dark-border/50;
+}
+
+/* Scrollbar - refined */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-surface-border dark:bg-dark-border rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-surface-textMuted dark:bg-dark-textMuted;
+}
+
+/* Focus visible for accessibility */
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-primary-500;
+}
+
+/* Selection */
+::selection {
+  @apply bg-primary-200 text-primary-900;
+}
+
+.dark ::selection {
+  @apply bg-primary-700 text-primary-100;
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
