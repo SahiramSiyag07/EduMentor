@@ -1,8 +1,8 @@
 const mongoose = require('mongoose');
-const User = require('./models/User');
+const User = require('../server/models/User');
 const bcrypt = require('bcryptjs');
 
-require('dotenv').config();
+require('dotenv').config({ path: require('path').join(__dirname, '../.env') });
 
 async function createStaticAdmin() {
   try {
@@ -17,16 +17,12 @@ async function createStaticAdmin() {
     await User.deleteMany({ role: 'admin' });
     console.log('🗑️  Cleaned existing admin users');
 
-    // Hash the password "admin123"
-    const salt = await bcrypt.genSalt(10);
-    const hashedPassword = await bcrypt.hash('admin123', salt);
-    console.log('🔐 Password hashed successfully');
-
-    // Create static admin user
+    // Create static admin user with plain text password
+    // (Mongoose pre-save hook will handle hashing)
     const admin = new User({
       name: 'Administrator',
       email: 'admin@system.com',
-      password: hashedPassword,
+      password: 'admin123',
       role: 'admin',
       isVerified: true,
       isOnline: false,

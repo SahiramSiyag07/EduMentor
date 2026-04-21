@@ -3,7 +3,7 @@ import { useAuth } from '../contexts/AuthContext';
 import { FiUser, FiMail, FiPhone, FiCalendar, FiEdit2, FiBook, FiAward, FiCamera, FiActivity } from 'react-icons/fi';
 import { FaRupeeSign } from 'react-icons/fa';
 import axios from 'axios';
-import Avatar from '../components/ui/Avatar';
+import Avatar from '../components/common/Avatar';
 
 const Profile = () => {
   const { user, updateUser } = useAuth();

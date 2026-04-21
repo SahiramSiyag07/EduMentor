@@ -1,14 +1,14 @@
 import React, { Suspense, lazy } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import PremiumToastContainer from './components/ui/PremiumToast';
+import PremiumToastContainer from './components/common/PremiumToast';
 import { AuthProvider } from './contexts/AuthContext';
 import { SocketProvider } from './contexts/SocketContext';
 import { ThemeProvider } from './contexts/ThemeContext';
-import ProtectedRoute from './components/ProtectedRoute';
-import Layout from './components/Layout';
-import ErrorBoundary from './components/ui/ErrorBoundary';
-import LoadingSkeleton from './components/ui/LoadingSkeleton';
-import ScrollToTop from './components/ScrollToTop';
+import ProtectedRoute from './components/layout/ProtectedRoute';
+import Layout from './components/layout/Layout';
+import ErrorBoundary from './components/common/ErrorBoundary';
+import LoadingSkeleton from './components/common/LoadingSkeleton';
+import ScrollToTop from './components/layout/ScrollToTop';
 import Help from './pages/Help';
 import Contact from './pages/Contact';
 

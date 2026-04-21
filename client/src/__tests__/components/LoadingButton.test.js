@@ -1,6 +1,6 @@
 import React from 'react';
 import { render, screen, fireEvent } from '@testing-library/react';
-import LoadingButton from '../../components/ui/LoadingButton';
+import LoadingButton from '../../components/common/LoadingButton';
 
 describe('LoadingButton', () => {
   test('renders children correctly', () => {

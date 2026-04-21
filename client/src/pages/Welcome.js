@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
-import SimpleNav from '../components/SimpleNav';
-import { Footer } from '../components/ui/Footer';
+import SimpleNav from '../components/layout/SimpleNav';
+import { Footer } from '../components/common/Footer';
 import { FiBook, FiUsers, FiVideo, FiAward, FiClock, FiArrowRight, FiStar, FiCheck } from 'react-icons/fi';
 
 const Welcome = () => {

@@ -2,8 +2,8 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { FiSearch, FiFilter, FiCalendar, FiUser, FiEye, FiCheckCircle, FiXCircle, FiClock } from 'react-icons/fi';
 import { FaRupeeSign } from 'react-icons/fa';
-import GlassCard from '../../components/ui/GlassCard';
-import StatusBadge from '../../components/ui/StatusBadge';
+import GlassCard from '../../components/common/GlassCard';
+import StatusBadge from '../../components/common/StatusBadge';
 
 const AdminBookings = () => {
   const [bookings, setBookings] = useState([]);

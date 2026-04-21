@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
-const User = require('./models/User');
+const User = require('../server/models/User');
 const bcrypt = require('bcryptjs');
-require('dotenv').config();
+require('dotenv').config({ path: require('path').join(__dirname, '../.env') });
 
 async function debugLogin() {
   try {

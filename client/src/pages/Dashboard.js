@@ -6,9 +6,9 @@ import axios from 'axios';
 import { motion } from 'framer-motion';
 import CountUp from 'react-countup';
 import { useInView } from 'react-intersection-observer';
-import GlassCard from '../components/ui/GlassCard.js';
-import StatusBadge from '../components/ui/StatusBadge.js';
-import Avatar from '../components/ui/Avatar';
+import GlassCard from '../components/common/GlassCard.js';
+import StatusBadge from '../components/common/StatusBadge.js';
+import Avatar from '../components/common/Avatar';
 import { 
   FiUsers, 
   FiCalendar, 

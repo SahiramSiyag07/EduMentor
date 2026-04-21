@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 require('dotenv').config({ path: __dirname + '/../.env' });
 
-const Admin = require('./models/Admin');
+const Admin = require('../server/models/Admin');
 
 const connectDB = async () => {
   try {

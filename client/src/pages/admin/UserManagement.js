@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { FiSearch, FiFilter, FiEdit2, FiTrash2, FiUser, FiMail, FiCalendar, FiShield, FiCheck, FiX, FiUsers } from 'react-icons/fi';
-import GlassCard from '../../components/ui/GlassCard';
+import GlassCard from '../../components/common/GlassCard';
 
 const UserManagement = () => {
   const [users, setUsers] = useState([]);

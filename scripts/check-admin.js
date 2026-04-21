@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
-const User = require('./models/User');
-require('dotenv').config();
+const User = require('../server/models/User');
+require('dotenv').config({ path: require('path').join(__dirname, '../.env') });
 
 const checkAdmin = async () => {
   try {

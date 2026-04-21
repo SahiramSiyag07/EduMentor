@@ -9,13 +9,13 @@ import {
   FiUsers, FiCalendar, FiActivity, FiServer, FiDatabase, FiClock, 
   FiCheckCircle, FiArrowRight, FiTrendingUp, FiUserCheck, FiBookOpen, FiMessageSquare
 } from 'react-icons/fi';
-import GlassCard from '../../components/ui/GlassCard';
-import StatusBadge from '../../components/ui/StatusBadge';
-import BookingsChart from '../../components/charts/BookingsChart';
-import RevenueChart from '../../components/charts/RevenueChart';
-import UserGrowthChart from '../../components/charts/UserGrowthChart';
-import StatusPieChart from '../../components/charts/StatusPieChart';
-import TopSubjectsChart from '../../components/charts/TopSubjectsChart';
+import GlassCard from '../../components/common/GlassCard';
+import StatusBadge from '../../components/common/StatusBadge';
+import BookingsChart from '../../components/features/charts/BookingsChart';
+import RevenueChart from '../../components/features/charts/RevenueChart';
+import UserGrowthChart from '../../components/features/charts/UserGrowthChart';
+import StatusPieChart from '../../components/features/charts/StatusPieChart';
+import TopSubjectsChart from '../../components/features/charts/TopSubjectsChart';
 
 const AnimatedStat = ({ value = 0, suffix = '', prefix = '', decimals = 0 }) => {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.5 });

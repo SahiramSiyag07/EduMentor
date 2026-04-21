@@ -1,5 +1,5 @@
 const mongoose = require('mongoose');
-const Admin = require('./models/Admin');
+const Admin = require('../server/models/Admin');
 require('dotenv').config({ path: __dirname + '/../.env' });
 
 const createAdmin = async () => {
